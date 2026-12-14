@@ -7,7 +7,7 @@ read its spooled files (its containers' logs), and press F5 to refresh. From the
 operator's day: `WRKSYSSTS` (nodes as storage pools), `WRKSBS`, `DSPMSG QSYSOPR` (the cluster's warnings) and
 `WRKJOBSCDE` (CronJobs as job schedule entries, to hold, release and submit).
 
-![Work with Active Jobs](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/wrkactjob/docs/screenshots/wrkactjob.png)
+![Work with Active Jobs](https://raw.githubusercontent.com/jfvilas/wrkactjob/master/docs/screenshots/wrkactjob.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
 - Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/wrkactjob`)
@@ -151,47 +151,47 @@ for them and no pools, and `DSPMSG` leaves out the nodes' messages.
 
 An option not valid: the message on the error line, the keyboard locked (`X II`) until Reset:
 
-![Option not valid](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/wrkactjob/docs/screenshots/error.png)
+![Option not valid](https://raw.githubusercontent.com/jfvilas/wrkactjob/master/docs/screenshots/error.png)
 
 F11, the third view: the subsystem's and the jobs' full Kubernetes names:
 
-![Full names](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/wrkactjob/docs/screenshots/names.png)
+![Full names](https://raw.githubusercontent.com/jfvilas/wrkactjob/master/docs/screenshots/names.png)
 
 `7` on a job in `MSGW`, and `4`, the End Job prompt:
 
-![Display Messages](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/wrkactjob/docs/screenshots/message.png)
+![Display Messages](https://raw.githubusercontent.com/jfvilas/wrkactjob/master/docs/screenshots/message.png)
 
-![End Job](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/wrkactjob/docs/screenshots/endjob.png)
+![End Job](https://raw.githubusercontent.com/jfvilas/wrkactjob/master/docs/screenshots/endjob.png)
 
 `8`, the containers as spooled files, and `5` on one, its log:
 
-![Spooled files](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/wrkactjob/docs/screenshots/spooled-files.png)
+![Spooled files](https://raw.githubusercontent.com/jfvilas/wrkactjob/master/docs/screenshots/spooled-files.png)
 
-![Display Spooled File](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/wrkactjob/docs/screenshots/dspsplf.png)
+![Display Spooled File](https://raw.githubusercontent.com/jfvilas/wrkactjob/master/docs/screenshots/dspsplf.png)
 
 `5`, Work with Job, and the Main Menu with the commands of the other panels:
 
-![Work with Job](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/wrkactjob/docs/screenshots/wrkjob.png)
+![Work with Job](https://raw.githubusercontent.com/jfvilas/wrkactjob/master/docs/screenshots/wrkjob.png)
 
-![Main Menu](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/wrkactjob/docs/screenshots/menu.png)
+![Main Menu](https://raw.githubusercontent.com/jfvilas/wrkactjob/master/docs/screenshots/menu.png)
 
 `WRKSYSSTS`, a pool per node:
 
-![Work with System Status](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/wrkactjob/docs/screenshots/wrksyssts.png)
+![Work with System Status](https://raw.githubusercontent.com/jfvilas/wrkactjob/master/docs/screenshots/wrksyssts.png)
 
 `WRKJOBSCDE`, a CronJob held again after `6` and `3`:
 
-![Work with Job Schedule Entries](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/wrkactjob/docs/screenshots/wrkjobscde.png)
+![Work with Job Schedule Entries](https://raw.githubusercontent.com/jfvilas/wrkactjob/master/docs/screenshots/wrkjobscde.png)
 
 `DSPMSG QSYSOPR`, F1 on the failing job's message, and `5` on `WRKSBS`, the subsystem's attributes:
 
-![Additional Message Information](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/wrkactjob/docs/screenshots/message-details.png)
+![Additional Message Information](https://raw.githubusercontent.com/jfvilas/wrkactjob/master/docs/screenshots/message-details.png)
 
-![Display Operational Attributes](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/wrkactjob/docs/screenshots/dspsbsd.png)
+![Display Operational Attributes](https://raw.githubusercontent.com/jfvilas/wrkactjob/master/docs/screenshots/dspsbsd.png)
 
 A 3477-FC at 27x132 as a green 5251, the elapsed data beside the status:
 
-![27x132 green](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/wrkactjob/docs/screenshots/wide-green.png)
+![27x132 green](https://raw.githubusercontent.com/jfvilas/wrkactjob/master/docs/screenshots/wide-green.png)
 
 ## Building
 
