@@ -4,7 +4,7 @@
     "displayName": "WRKACTJOB",
     "extensionType": "plugin",
     "publisher": "@jfvilas",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "tags": [
         "operations",
         "kubernetes",
@@ -16,8 +16,7 @@
     "website": "https://github.com/jfvilas/wrkactjob",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/jfvilas/kwirth.git",
-        "directory": "plugins/wrkactjob"
+        "url": "git+https://github.com/jfvilas/wrkactjob.git"
     },
     "requiresRestart": false,
     "requiresExtension": [
@@ -34,9 +33,9 @@
         "test": "node tests/run.mjs"
     },
     "dependencies": {
-        "@kwirthmagnify/kwirth-common": "^0.5.96",
-        "@kwirthmagnify/kwirth-common-back": "^0.6.19",
-        "@kwirthmagnify/kwirth-common-front": "^0.5.83"
+        "@kwirthmagnify/kwirth-common": "^0.5.98",
+        "@kwirthmagnify/kwirth-common-back": "^0.6.22",
+        "@kwirthmagnify/kwirth-common-front": "^0.5.99"
     },
     "devDependencies": {
         "@jfvilas/kwirth-dce-blockterm": "^0.2.0",
