@@ -7,13 +7,13 @@
 > del [PRD](PRD.md) y del [PRD-fase3](PRD-fase3.md), y no repite ni su problema ni sus decisiones (D1–D18).
 >
 > **Dónde vive:**
-> - `~/github/kwirth/plugins/wrkactjob`: repo anidado (rama `main`, identidad `jfvilas`) **sin remoto**,
->   gitignorado en el core, como SDSF.
-> - `~/github/kwirth/dces/blockterm`: la DCE (D3, D4), también repo anidado sin remoto. `dces/*/` ya está
->   gitignorado en el core.
+> - `~/github/kwirth/plugins/wrkactjob`: repo anidado (rama `master`, identidad `jfvilas`), gitignorado en el
+>   core, con `origin` = **github.com/jfvilas/wrkactjob**.
+> - `~/github/kwirth/dces/blockterm`: la DCE (D3, D4), también repo anidado, con `origin` =
+>   **github.com/jfvilas/blockterm**. `dces/*/` ya está gitignorado en el core.
 >
-> Los dos suben a master de github.com/jfvilas/kwirth con `git subtree`, desde `~/github/jfvilas/kwirth`
-> (`--prefix plugins/wrkactjob` y `--prefix dces/blockterm`). ⛔ Ninguno lleva `origin`.
+> Cada uno se sube a su repo propio con `git push`. (Hasta el 2026-12-14 se copiaban a github.com/jfvilas/kwirth
+> con `git subtree`; ese modelo se retiró: jfvilas/kwirth es ahora solo el índice y el marketplace.)
 >
 > Documento **vivo y append-only**. Se para al final de **cada stream**: commit, informe y OK antes del
 > siguiente.
