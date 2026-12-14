@@ -10,10 +10,10 @@ operator's day: `WRKSYSSTS` (nodes as storage pools), `WRKSBS`, `DSPMSG QSYSOPR`
 ![Work with Active Jobs](https://raw.githubusercontent.com/jfvilas/wrkactjob/master/docs/screenshots/wrkactjob.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
-- Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/wrkactjob`)
+- Plugin source: https://github.com/jfvilas/wrkactjob
 - License: MIT.
 - The 5250 terminal (engine, screen, keyboard and font) comes from the **Block Terminal** DCE,
-  `@jfvilas/kwirth-dce-blockterm` ([`dces/blockterm`](https://github.com/jfvilas/kwirth/tree/master/dces/blockterm)),
+  `@jfvilas/kwirth-dce-blockterm` ([github.com/jfvilas/blockterm](https://github.com/jfvilas/blockterm)),
   which WRKACTJOB requires. It is the same terminal as the SDSF plugin's.
 
 ## IBM i → Kubernetes

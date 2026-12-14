@@ -9,7 +9,7 @@ import { EWrkModel, IWrkactjobInstanceConfig } from '../common/WrkactjobTypes'
 const WrkactjobIcon = <Terminal />
 
 // WRKACTJOB's documentation is its README on GitHub; this is the section about the terminal.
-const HELP_URL = 'https://github.com/jfvilas/kwirth/tree/master/plugins/wrkactjob#the-terminal'
+const HELP_URL = 'https://github.com/jfvilas/wrkactjob#the-terminal'
 
 const MODELS: { model: EWrkModel; label: string }[] = [
     { model: EWrkModel.MODEL_24X80, label: '3179-2 (24x80)' },
